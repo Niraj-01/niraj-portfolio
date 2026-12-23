@@ -24,3 +24,5 @@ Then open <http://localhost:8000>.
 | `assets/img` | Project screenshots, favicon, touch icon and social preview image |
 
 If the site moves to another address, update the URLs in the `<head>` of `index.html` and the `/niraj-portfolio/` paths in `404.html`.
+
+When you change the CSS, JavaScript or an image, raise its `?v=` number in `index.html` (and `404.html` for the CSS). Otherwise returning visitors can get a new page with old styles.

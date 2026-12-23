@@ -106,7 +106,7 @@
   });
 
   /* Custom cursor: the ring trails the dot, and the loop stops once it catches up */
-  const dot = $('.cursor');
+  const dot = $('.cursor-dot');
   const ring = $('.cursor-ring');
   let mx = 0, my = 0, rx = 0, ry = 0, running = false;
   const follow = () => {

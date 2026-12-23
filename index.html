@@ -4,455 +4,246 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Niraj Vaidya · Software Engineer</title>
-<meta name="description" content="Niraj Ashwin Vaidya. Software engineer who builds production AI products with Next.js, TypeScript and Python." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Space+Grotesk:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<style>
-  * { margin:0; padding:0; box-sizing:border-box; }
+<meta name="description" content="Niraj Ashwin Vaidya. Software engineer who builds production AI products with Next.js, TypeScript and Python.">
+<meta name="author" content="Niraj Ashwin Vaidya">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://niraj-01.github.io/niraj-portfolio/">
 
-  /* ─────────────────────────────────────────────────────────────
-     Modular type scale — Major Third (ratio 1.25), 16px base.
-     Large display/heading tiers scale fluidly with clamp();
-     text tiers stay fixed for stable readability.
-     ───────────────────────────────────────────────────────────── */
-  :root{
-    --fs-display: clamp(3rem, 1.2rem + 9vw, 11.5rem);       /* 48 → 184px  */
-    --fs-h1:      clamp(2.25rem, 1.4rem + 4.2vw, 5.5rem);   /* 36 → 88px   */
-    --fs-h2:      clamp(1.75rem, 1.2rem + 2.6vw, 3.8rem);   /* 28 → 61px   */
-    --fs-h3:      clamp(1.625rem, 1.25rem + 1.6vw, 2.375rem); /* 26 → 38px */
-    --fs-h4:      1.875rem;   /* 30px — stat figures            */
-    --fs-body-lg: 1.25rem;    /* 20px — lead / intro text       */
-    --fs-body:    1rem;       /* 16px — base body               */
-    --fs-small:   0.8rem;     /* 12.8px — mono labels, dates    */
-    --fs-caption: 0.64rem;    /* 10.24px — micro captions       */
-  }
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://niraj-01.github.io/niraj-portfolio/">
+<meta property="og:title" content="Niraj Vaidya · Software Engineer">
+<meta property="og:description" content="Niraj Ashwin Vaidya. Software engineer who builds production AI products with Next.js, TypeScript and Python.">
+<meta property="og:image" content="https://niraj-01.github.io/niraj-portfolio/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Niraj Vaidya, software engineer">
+<meta name="twitter:card" content="summary_large_image">
 
-  html { scroll-behavior:smooth; }
-  body { background:#0b0b0c; color:#f2f0ea; font-family:"Space Grotesk",sans-serif; -webkit-font-smoothing:antialiased; overflow-x:hidden; }
-  ::selection { background:#d8ff3e; color:#0b0b0c; }
-  a { color:inherit; text-decoration:none; }
-  @keyframes marquee { from{transform:translateX(0);} to{transform:translateX(-50%);} }
-  @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0;} }
-  @media (hover:hover) and (pointer:fine){ * { cursor:none !important; } }
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/style.css">
+<!-- If the script can't load, drop the "js" class so nothing stays hidden waiting for it. -->
+<script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
 
-  .proj-slot {
-    position:absolute; inset:0; width:100%; height:100%;
-    display:flex; align-items:center; justify-content:center; flex-direction:column; gap:14px;
-    background:
-      radial-gradient(120% 120% at 0% 0%, rgba(216,255,62,0.10), transparent 55%),
-      linear-gradient(150deg, #16161a 0%, #101013 100%);
-  }
-  .proj-slot .mark { font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h1); letter-spacing:-0.04em; color:rgba(242,240,234,0.92); line-height:0.9; }
-  .proj-slot .mark span { color:#d8ff3e; }
-  .proj-slot .tag { font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.14em; color:#8a8a86; }
-</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Niraj Ashwin Vaidya",
+  "url": "https://niraj-01.github.io/niraj-portfolio/",
+  "jobTitle": "Software Engineer",
+  "email": "mailto:nirajvaidya0.0@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressCountry": "IN" },
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Amity University" },
+  "sameAs": ["https://github.com/Niraj-01", "https://linkedin.com/in/niraj-vaidya", "https://leetcode.com/u/CIL2xvwG4T/"]
+}
+</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
 
-<!-- polite live region: announces the active section to screen readers on navigation -->
-<div id="srStatus" aria-live="polite" role="status" style="position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;"></div>
+  <header>
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#top" aria-label="Niraj, back to top">Niraj<span class="dot">.</span></a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li class="opt"><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<div data-screen-label="Portfolio" style="position:relative; width:100%; background:#0b0b0c;">
-
-  <!-- grain -->
-  <div style="position:fixed; inset:0; z-index:9000; pointer-events:none; opacity:0.05; mix-blend-mode:overlay; background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22120%22><filter id=%22n%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%220.9%22 numOctaves=%222%22/></filter><rect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22/></svg>');"></div>
-
-  <!-- custom cursor -->
-  <div id="cursorDot" style="position:fixed; top:0; left:0; width:7px; height:7px; border-radius:50%; background:#d8ff3e; z-index:10000; pointer-events:none; transform:translate(-50%,-50%); will-change:transform; mix-blend-mode:difference;"></div>
-  <div id="cursorRing" style="position:fixed; top:0; left:0; width:38px; height:38px; border-radius:50%; border:1px solid rgba(242,240,234,0.55); z-index:10000; pointer-events:none; transform:translate(-50%,-50%); will-change:transform,width,height; transition:width .25s ease, height .25s ease, background .25s ease, border-color .25s ease; mix-blend-mode:difference;"></div>
-
-  <!-- loader -->
-  <div id="loader" style="position:fixed; inset:0; z-index:11000; background:#0b0b0c; display:flex; align-items:flex-end; justify-content:space-between; padding:6vw; pointer-events:none;">
-    <div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-display); line-height:0.9; letter-spacing:-0.03em;">N<span style="color:#d8ff3e;">.</span></div>
-    <div id="loaderNum" style="font-family:'Space Mono',monospace; font-size:var(--fs-h1); font-weight:700; letter-spacing:-0.02em;">000</div>
-  </div>
-
-  <!-- scroll progress -->
-  <div style="position:fixed; top:0; left:0; right:0; height:2px; z-index:9500; background:transparent;">
-    <div id="progress" style="height:100%; width:0%; background:#d8ff3e; transform-origin:left;"></div>
-  </div>
-
-  <!-- nav -->
-  <nav style="position:fixed; top:0; left:0; right:0; height:64px; display:flex; align-items:center; justify-content:space-between; padding:0 max(22px,4vw); z-index:8000; mix-blend-mode:difference;">
-    <a href="#top" data-mag="0.3" style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-body-lg); letter-spacing:-0.01em;">Niraj<span style="color:#d8ff3e;">.</span></a>
-    <div style="display:flex; gap:26px; font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.04em; text-transform:uppercase;">
-      <a href="#work" data-mag="0.4">Work</a>
-      <a href="#about" data-mag="0.4">About</a>
-      <a href="#contact" data-mag="0.4">Contact</a>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section id="top" data-title="Home" style="min-height:100svh; display:flex; flex-direction:column; justify-content:center; padding:120px max(22px,4vw) 0;">
-    <div style="display:flex; align-items:center; gap:14px; margin-bottom:36px;" data-reveal>
-      <span style="width:8px; height:8px; border-radius:50%; background:#d8ff3e; display:inline-block; animation:blink 1.6s ease-in-out infinite;"></span>
-      <span style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.18em; text-transform:uppercase; color:#8a8a86;">Available for work · Mumbai, IN</span>
-    </div>
-    <h1 style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-display); line-height:0.9; letter-spacing:-0.04em; margin:0;">
-      <span data-line style="display:block; overflow:hidden;"><span data-line-inner style="display:block;">SOFTWARE</span></span>
-      <span data-line style="display:block; overflow:hidden;"><span data-line-inner style="display:block;">ENGINEER<span style="color:#d8ff3e;">.</span></span></span>
-    </h1>
-    <div style="display:flex; flex-wrap:wrap; gap:40px; align-items:flex-end; justify-content:space-between; margin-top:48px;">
-      <p data-reveal style="font-size:var(--fs-body-lg); color:#b9b8b3; max-width:560px; line-height:1.45; letter-spacing:-0.01em;">I take products from idea to production: Gemini-powered vision pipelines and live platforms running daily operations for real businesses. Shipped, and used today.</p>
-      <a href="#work" data-mag="0.5" data-cursor="view" style="flex-shrink:0; display:inline-flex; align-items:center; gap:12px; font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.1em; border:1px solid rgba(242,240,234,0.25); padding:18px 26px; border-radius:980px;" data-reveal>
-        Selected Work <span style="font-size:var(--fs-body);">↓</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- marquee -->
-  <div style="border-top:1px solid rgba(242,240,234,0.12); border-bottom:1px solid rgba(242,240,234,0.12); overflow:hidden; padding:22px 0; white-space:nowrap;">
-    <div style="display:inline-block; animation:marquee 26s linear infinite; font-family:'Syne',sans-serif; font-weight:700; font-size:var(--fs-h2); letter-spacing:-0.02em;">
-      <span style="color:#8a8a86;">Next.js</span> &nbsp;✦&nbsp; TypeScript &nbsp;✦&nbsp; <span style="color:#d8ff3e;">Gemini AI</span> &nbsp;✦&nbsp; Python &nbsp;✦&nbsp; <span style="color:#8a8a86;">TensorFlow</span> &nbsp;✦&nbsp; Supabase &nbsp;✦&nbsp; FastAPI &nbsp;✦&nbsp;
-      <span style="color:#8a8a86;">Next.js</span> &nbsp;✦&nbsp; TypeScript &nbsp;✦&nbsp; <span style="color:#d8ff3e;">Gemini AI</span> &nbsp;✦&nbsp; Python &nbsp;✦&nbsp; <span style="color:#8a8a86;">TensorFlow</span> &nbsp;✦&nbsp; Supabase &nbsp;✦&nbsp; FastAPI &nbsp;✦&nbsp;
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section id="about" data-title="About" style="padding:130px max(22px,4vw); max-width:1100px; margin:0 auto;">
-    <div data-reveal style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.18em; text-transform:uppercase; color:#d8ff3e; margin-bottom:40px;">( 01 ) / About</div>
-    <p data-words style="font-family:'Syne',sans-serif; font-weight:600; font-size:var(--fs-h2); line-height:1.18; letter-spacing:-0.02em;">I'm Niraj, an engineer who ships AI products that real people use every day, and I move fast. From OCR pipelines that digitize handwritten registers to nutrition apps that read a plate from a photo, I turn ideas into live, working software.</p>
-  </section>
-
-  <!-- WORK -->
-  <section id="work" data-title="Selected Work" style="padding:40px max(22px,4vw) 110px;">
-    <div style="display:flex; align-items:baseline; justify-content:space-between; gap:20px; max-width:1280px; margin:0 auto 60px; flex-wrap:wrap;">
-      <h2 data-reveal style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h1); letter-spacing:-0.03em; line-height:0.95;">Selected Work</h2>
-      <div data-reveal style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.1em; text-transform:uppercase; color:#8a8a86;">( 02 ) / 2024–2026</div>
-    </div>
-    <div style="max-width:1280px; margin:0 auto; display:flex; flex-direction:column; gap:80px;">
-
-      <!-- Project 01 -->
-      <article data-reveal data-proj style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:clamp(24px,5vw,80px); align-items:center;">
-        <div data-proj-media="false" style="position:relative; aspect-ratio:16/10; border-radius:16px; overflow:hidden; border:1px solid rgba(242,240,234,0.12); background:#141416;">
-          <div class="proj-slot"><div class="mark">GC<span>.</span></div><div class="tag">GymCentre</div></div>
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" data-title="Home">
+      <p class="status label"><i aria-hidden="true"></i>Available for work · Mumbai, IN</p>
+      <div class="hero-title">
+        <h1 aria-label="Niraj Vaidya, Software Engineer"><span class="line"><span>SOFTWARE</span></span> <span class="line"><span>ENGINEER<span class="dot">.</span></span></span></h1>
+      </div>
+      <div class="hero-foot">
+        <p class="lead">I take products from idea to production: Gemini-powered vision pipelines and live platforms running daily operations for real businesses. Shipped, and used today.</p>
+        <div class="hero-actions">
+          <a class="btn btn-lg btn-primary" href="#work" data-mag="0.25">Selected work <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1.5 6.5 6 11l4.5-4.5"/></svg></a>
+          <a class="btn btn-lg" href="#contact" data-mag="0.25">Get in touch</a>
         </div>
-        <div data-proj-body="false">
-          <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-            <span style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e;">01</span>
-            <span style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.08em; text-transform:uppercase; color:#8a8a86;">Production AI Platform</span>
-          </div>
-          <h3 data-cursor="view" style="font-family:'Syne',sans-serif; font-weight:700; font-size:var(--fs-h2); letter-spacing:-0.02em; line-height:1; margin-bottom:16px;">GymCentre</h3>
-          <div style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e; letter-spacing:0.02em; margin-bottom:18px;">Next.js · TypeScript · Supabase · Gemini AI</div>
-          <p style="color:#b9b8b3; font-size:var(--fs-body); line-height:1.55; max-width:48ch; margin-bottom:26px;">A full-stack gym management platform running live operations for Matoshree Fitness. Tenant-isolated dashboard backed by Postgres Row-Level Security, a Gemini Vision OCR module that digitizes handwritten registers, and one-tap WhatsApp renewal reminders.</p>
-          <div style="display:flex; gap:36px; flex-wrap:wrap; margin-bottom:28px;">
-            <div><div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h4); letter-spacing:-0.02em;">75+</div><div style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:#8a8a86; margin-top:4px;">active members</div></div>
-            <div><div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h4); letter-spacing:-0.02em;">94%</div><div style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:#8a8a86; margin-top:4px;">OCR accuracy</div></div>
-            <div><div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h4); letter-spacing:-0.02em;">~10h</div><div style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:#8a8a86; margin-top:4px;">saved / week</div></div>
-          </div>
-          <div style="display:flex; gap:14px; flex-wrap:wrap;">
-            <a href="https://gym-centre-nu.vercel.app" target="_blank" rel="noopener" data-mag="0.4" style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.08em; border:1px solid rgba(242,240,234,0.25); padding:12px 20px; border-radius:980px;">Live ↗</a>
-            <a href="https://github.com/Niraj-01/gym-center" target="_blank" rel="noopener" data-mag="0.4" style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.08em; border:1px solid rgba(242,240,234,0.25); padding:12px 20px; border-radius:980px;">GitHub ↗</a>
-          </div>
-        </div>
-      </article>
+      </div>
+    </section>
 
-      <!-- Project 02 (flipped) -->
-      <article data-reveal data-proj style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:clamp(24px,5vw,80px); align-items:center;">
-        <div data-proj-media="true" style="position:relative; aspect-ratio:16/10; border-radius:16px; overflow:hidden; border:1px solid rgba(242,240,234,0.12); background:#141416;">
-          <div class="proj-slot"><div class="mark">CT<span>.</span></div><div class="tag">Calories Tracker</div></div>
-        </div>
-        <div data-proj-body="true">
-          <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-            <span style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e;">02</span>
-            <span style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.08em; text-transform:uppercase; color:#8a8a86;">AI Nutrition App</span>
-          </div>
-          <h3 data-cursor="view" style="font-family:'Syne',sans-serif; font-weight:700; font-size:var(--fs-h2); letter-spacing:-0.02em; line-height:1; margin-bottom:16px;">Calories Tracker</h3>
-          <div style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e; letter-spacing:0.02em; margin-bottom:18px;">Next.js · React · Gemini Vision · Firebase · Recharts</div>
-          <p style="color:#b9b8b3; font-size:var(--fs-body); line-height:1.55; max-width:48ch; margin-bottom:26px;">A live, mobile-first nutrition tracker where users log meals via AI photo scan, barcode, or search, recognizing food and estimating calories and macros at ~92% accuracy. Auto-personalizes BMR/TDEE goals and visualizes macro, water, and weight trends.</p>
-          <div style="display:flex; gap:36px; flex-wrap:wrap; margin-bottom:28px;">
-            <div><div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h4); letter-spacing:-0.02em;">~92%</div><div style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:#8a8a86; margin-top:4px;">macro accuracy</div></div>
-            <div><div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h4); letter-spacing:-0.02em;">3-way</div><div style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:#8a8a86; margin-top:4px;">photo·barcode·search</div></div>
-          </div>
-          <div style="display:flex; gap:14px; flex-wrap:wrap;">
-            <a href="https://calories-88b0d.web.app/" target="_blank" rel="noopener" data-mag="0.4" style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.08em; border:1px solid rgba(242,240,234,0.25); padding:12px 20px; border-radius:980px;">Live ↗</a>
-            <a href="https://github.com/Niraj-01/calories" target="_blank" rel="noopener" data-mag="0.4" style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.08em; border:1px solid rgba(242,240,234,0.25); padding:12px 20px; border-radius:980px;">GitHub ↗</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 03 -->
-      <article data-reveal data-proj style="display:grid; grid-template-columns:1.05fr 0.95fr; gap:clamp(24px,5vw,80px); align-items:center;">
-        <div data-proj-media="false" style="position:relative; aspect-ratio:16/10; border-radius:16px; overflow:hidden; border:1px solid rgba(242,240,234,0.12); background:#141416;">
-          <div class="proj-slot"><div class="mark">PB<span>.</span></div><div class="tag">PaperBrain</div></div>
-        </div>
-        <div data-proj-body="false">
-          <div style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-            <span style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e;">03</span>
-            <span style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.08em; text-transform:uppercase; color:#8a8a86;">Document Intelligence</span>
-          </div>
-          <h3 data-cursor="view" style="font-family:'Syne',sans-serif; font-weight:700; font-size:var(--fs-h2); letter-spacing:-0.02em; line-height:1; margin-bottom:16px;">PaperBrain</h3>
-          <div style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e; letter-spacing:0.02em; margin-bottom:18px;">Python · TensorFlow · FastAPI · GCP · Next.js</div>
-          <p style="color:#b9b8b3; font-size:var(--fs-body); line-height:1.55; max-width:48ch; margin-bottom:26px;">An AI invoice processing system pairing Google Vision OCR with custom CNN classifiers. A multi-stage inference pipeline processes documents in under 1.5s, with LSTM/TCN models for downstream forecasting on extracted transactional data.</p>
-          <div style="display:flex; gap:36px; flex-wrap:wrap; margin-bottom:28px;">
-            <div><div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h4); letter-spacing:-0.02em;">96%</div><div style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:#8a8a86; margin-top:4px;">extraction accuracy</div></div>
-            <div><div style="font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-h4); letter-spacing:-0.02em;">&lt;1.5s</div><div style="font-family:'Space Mono',monospace; font-size:var(--fs-caption); text-transform:uppercase; letter-spacing:0.06em; color:#8a8a86; margin-top:4px;">per document</div></div>
-          </div>
-          <div style="display:flex; gap:14px; flex-wrap:wrap;">
-            <a href="https://github.com/Niraj-01/PaperBrain" target="_blank" rel="noopener" data-mag="0.4" style="display:inline-flex; align-items:center; gap:8px; font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.08em; border:1px solid rgba(242,240,234,0.25); padding:12px 20px; border-radius:980px;">GitHub ↗</a>
-          </div>
-        </div>
-      </article>
-
+    <div class="marquee">
+      <ul aria-label="Technologies I use"><li>Next.js</li><li>TypeScript</li><li class="hot">Gemini AI</li><li>Python</li><li>TensorFlow</li><li>Supabase</li><li>FastAPI</li><li>React</li><li>Firebase</li></ul>
+      <ul aria-hidden="true"><li>Next.js</li><li>TypeScript</li><li class="hot">Gemini AI</li><li>Python</li><li>TensorFlow</li><li>Supabase</li><li>FastAPI</li><li>React</li><li>Firebase</li></ul>
     </div>
-  </section>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" data-title="Experience" style="padding:0 max(22px,4vw) 120px;">
-    <div style="max-width:1100px; margin:0 auto;">
-      <div data-reveal style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.18em; text-transform:uppercase; color:#d8ff3e; margin-bottom:44px;">( 03 ) / Experience</div>
+    <section class="about" id="about" data-title="About" aria-labelledby="about-h">
+      <div class="wrap-narrow">
+        <h2 class="label" id="about-h" data-reveal>About</h2>
+        <p class="statement">I'm Niraj, an engineer who ships AI products that real people use every day, and I move fast. From OCR pipelines that digitize handwritten registers to nutrition apps that read a plate from a photo, I turn ideas into live, working software.</p>
+        <div class="toolkit" data-reveal>
+          <div><h3>Interface</h3><ul><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Recharts</li></ul></div>
+          <div><h3>Backend and data</h3><ul><li>Python</li><li>FastAPI</li><li>Supabase</li><li>Postgres</li><li>Firebase</li></ul></div>
+          <div><h3>AI and vision</h3><ul><li>Gemini</li><li>TensorFlow</li><li>Google Vision OCR</li><li>CNN, LSTM, TCN models</li></ul></div>
+          <div><h3>Delivery</h3><ul><li>Google Cloud</li><li>REST APIs</li><li>Husky</li><li>ESLint, Prettier</li></ul></div>
+        </div>
+      </div>
+    </section>
 
-      <div data-reveal data-role style="display:grid; grid-template-columns:200px 1fr; gap:30px; padding:38px 0; border-top:1px solid rgba(242,240,234,0.14); transition:padding-left .4s cubic-bezier(.22,.61,.36,1);">
-        <div style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#8a8a86;">Jun 2025 – Jul 2025</div>
+    <section class="work" id="work" data-title="Selected Work" aria-labelledby="work-h">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 id="work-h">Selected Work</h2>
+          <p class="label">2024–2026</p>
+        </div>
+        <div class="projects">
+        <article class="project" data-reveal>
+          <figure class="figure">
+            <div class="frame"><svg class="art" viewBox="0 0 640 400" aria-hidden="true">
+<g transform="rotate(-4 163 200)"><rect class="paper" x="64" y="66" width="198" height="262" rx="6"/><path class="rule" d="M196 66v262"/><path class="rule" d="M78 126h170"/><path class="ink" d="M90 116q6-14 12 0t12 0q5-10 10 0t32 -2"/><path class="ink" d="M212 116q4-12 9-2t10 0"/><path class="rule" d="M78 164h170"/><path class="ink" d="M90 154q6-14 12 0t12 0q5-10 10 0t10 -2"/><path class="ink" d="M212 154q4-12 9-2t10 0"/><path class="rule" d="M78 202h170"/><path class="ink" d="M90 192q6-14 12 0t12 0q5-10 10 0t44 -2"/><path class="ink" d="M212 192q4-12 9-2t10 0"/><path class="rule" d="M78 240h170"/><path class="ink" d="M90 230q6-14 12 0t12 0q5-10 10 0t20 -2"/><path class="ink" d="M212 230q4-12 9-2t10 0"/><path class="rule" d="M78 278h170"/><path class="ink" d="M90 268q6-14 12 0t12 0q5-10 10 0t0 -2"/><path class="ink" d="M212 268q4-12 9-2t10 0"/></g>
+<path class="hot" d="M44 84V56h28M254 56h28v28M282 312v28h-28M72 340H44v-28"/>
+<path class="hot scan" style="--scan:240px" d="M44 80h238"/>
+<path class="flow" d="M300 200h54"/>
+<rect class="card" x="372" y="60" width="216" height="280" rx="12"/><rect class="soft" x="390" y="80" width="84" height="10" rx="5"/><circle class="soft" cx="398" cy="122" r="9"/><rect class="mid" x="418" y="118" width="70" height="8" rx="4"/><rect class="soft" x="526" y="114" width="40" height="16" rx="8"/><circle class="hotf" cx="398" cy="162" r="9"/><rect class="mid" x="418" y="158" width="54" height="8" rx="4"/><rect class="hotf" x="526" y="154" width="40" height="16" rx="8"/><circle class="soft" cx="398" cy="202" r="9"/><rect class="mid" x="418" y="198" width="80" height="8" rx="4"/><rect class="soft" x="526" y="194" width="40" height="16" rx="8"/><circle class="soft" cx="398" cy="242" r="9"/><rect class="mid" x="418" y="238" width="62" height="8" rx="4"/><rect class="soft" x="526" y="234" width="40" height="16" rx="8"/><circle class="soft" cx="398" cy="282" r="9"/><rect class="mid" x="418" y="278" width="48" height="8" rx="4"/><rect class="soft" x="526" y="274" width="40" height="16" rx="8"/>
+</svg></div>
+            <figcaption>Handwritten register, read by OCR, becomes member records</figcaption>
+          </figure>
+          <div>
+            <p class="kind">Production AI platform</p>
+            <h3>GymCentre</h3>
+            <p class="stack">Next.js · TypeScript · Supabase · Gemini AI</p>
+            <p class="project-copy">A full-stack gym management platform running live operations for Matoshree Fitness. Tenant-isolated dashboard backed by Postgres Row-Level Security, a Gemini Vision OCR module that digitizes handwritten registers, and one-tap WhatsApp renewal reminders.</p>
+            <dl class="stats"><div><dt>Active members</dt><dd>75+</dd></div><div><dt>OCR accuracy</dt><dd>94%</dd></div><div><dt>Saved per week</dt><dd><span class="approx">~</span>10h</dd></div></dl>
+            <div class="links">
+              <a class="btn" href="https://gym-centre-nu.vercel.app" target="_blank" rel="noopener" data-mag="0.25">Live <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for GymCentre (opens in a new tab)</span></a>
+              <a class="btn" href="https://github.com/Niraj-01/gym-center" target="_blank" rel="noopener" data-mag="0.25">GitHub <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for GymCentre (opens in a new tab)</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <figure class="figure">
+            <div class="frame"><svg class="art" viewBox="0 0 640 400" aria-hidden="true">
+<circle class="paper" cx="190" cy="200" r="122"/><circle class="rule" cx="190" cy="200" r="92"/>
+<path class="soft" d="M128 184c-6-34 34-58 60-40 14 10 8 34-8 46-18 14-48 18-52-6z"/>
+<path class="mid" d="M206 160c18-20 52-6 54 20s-26 38-44 26-24-32-10-46z"/>
+<path class="hotf" d="M150 232c14-16 46-14 62-2s14 34-10 40-68-20-52-38z"/>
+<path class="rule" d="M222 172l20 24M234 164l16 20"/>
+<path class="hot" d="M54 96V64h32M294 64h32v32M326 304v32h-32M86 336H54v-32"/>
+<path class="hot scan" style="--scan:220px" d="M54 90h272"/>
+<path class="flow" d="M344 200h40"/>
+<circle class="wire" cx="490" cy="132" r="58" style="stroke-width:14"/>
+<circle class="hot draw" pathLength="1" cx="490" cy="132" r="58" transform="rotate(-90 490 132)" style="stroke-width:14;stroke-linecap:butt"/>
+<rect class="mid" x="466" y="123" width="48" height="10" rx="5"/><rect class="soft" x="474" y="140" width="32" height="7" rx="3.5"/>
+<g><rect class="soft" x="412" y="236" width="156" height="12" rx="6"/><rect class="hotf" x="412" y="236" width="112" height="12" rx="6"/>
+<rect class="soft" x="412" y="272" width="156" height="12" rx="6"/><rect class="mid" x="412" y="272" width="78" height="12" rx="6"/>
+<rect class="soft" x="412" y="308" width="156" height="12" rx="6"/><rect class="mid" x="412" y="308" width="46" height="12" rx="6"/></g>
+</svg></div>
+            <figcaption>Plate photo, recognized by AI, becomes calories and macros</figcaption>
+          </figure>
+          <div>
+            <p class="kind">AI nutrition app</p>
+            <h3>Calories Tracker</h3>
+            <p class="stack">Next.js · React · Gemini Vision · Firebase · Recharts</p>
+            <p class="project-copy">A live, mobile-first nutrition tracker where users log meals via AI photo scan, barcode, or search, recognizing food and estimating calories and macros at ~92% accuracy. Auto-personalizes BMR/TDEE goals and visualizes macro, water, and weight trends.</p>
+            <dl class="stats"><div><dt>Macro accuracy</dt><dd><span class="approx">~</span>92%</dd></div><div><dt>Photo, barcode, search</dt><dd>3-way</dd></div></dl>
+            <div class="links">
+              <a class="btn" href="https://calories-88b0d.web.app/" target="_blank" rel="noopener" data-mag="0.25">Live <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for Calories Tracker (opens in a new tab)</span></a>
+              <a class="btn" href="https://github.com/Niraj-01/calories" target="_blank" rel="noopener" data-mag="0.25">GitHub <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for Calories Tracker (opens in a new tab)</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal>
+          <figure class="figure">
+            <div class="frame"><svg class="art" viewBox="0 0 640 400" aria-hidden="true">
+<path class="paper" d="M56 72h130l38 38v218H56z"/><path class="paper" d="M186 72v38h38"/>
+<rect class="mid" x="76" y="96" width="62" height="10" rx="5"/><rect class="soft" x="76" y="116" width="42" height="7" rx="3.5"/>
+<path class="rule" d="M76 152h128M76 180h128M76 208h128M76 236h128"/>
+<rect class="soft" x="76" y="162" width="70" height="7" rx="3.5"/><rect class="soft" x="180" y="162" width="24" height="7" rx="3.5"/>
+<rect class="soft" x="76" y="190" width="54" height="7" rx="3.5"/><rect class="soft" x="180" y="190" width="24" height="7" rx="3.5"/>
+<rect class="soft" x="76" y="218" width="80" height="7" rx="3.5"/><rect class="soft" x="180" y="218" width="24" height="7" rx="3.5"/>
+<rect class="mid" x="154" y="272" width="46" height="10" rx="5"/>
+<rect class="hot" x="68" y="88" width="80" height="42" rx="5" style="stroke-width:2"/><rect class="hot" x="144" y="262" width="66" height="30" rx="5" style="stroke-width:2"/>
+<path class="hot scan" style="--scan:224px" d="M44 88h192"/>
+<path class="flow" d="M240 200h36"/><path class="wire" d="M292 130L346 95"/><path class="wire" d="M292 130L346 165"/><path class="wire" d="M292 130L346 235"/><path class="wire" d="M292 130L346 305"/><path class="wire" d="M292 200L346 95"/><path class="wire" d="M292 200L346 165"/><path class="wire" d="M292 200L346 235"/><path class="wire" d="M292 200L346 305"/><path class="wire" d="M292 270L346 95"/><path class="wire" d="M292 270L346 165"/><path class="wire" d="M292 270L346 235"/><path class="wire" d="M292 270L346 305"/><path class="wire" d="M346 95L400 165"/><path class="wire" d="M346 95L400 235"/><path class="wire" d="M346 165L400 165"/><path class="wire" d="M346 165L400 235"/><path class="wire" d="M346 235L400 165"/><path class="wire" d="M346 235L400 235"/><path class="wire" d="M346 305L400 165"/><path class="wire" d="M346 305L400 235"/><circle class="card" cx="292" cy="130" r="8"/><circle class="hotf" cx="292" cy="200" r="8"/><circle class="card" cx="292" cy="270" r="8"/><circle class="card" cx="346" cy="95" r="8"/><circle class="hotf" cx="346" cy="165" r="8"/><circle class="card" cx="346" cy="235" r="8"/><circle class="card" cx="346" cy="305" r="8"/><circle class="card" cx="400" cy="165" r="8"/><circle class="hotf" cx="400" cy="235" r="8"/>
+<path class="flow" d="M418 200h30"/>
+<rect class="card" x="462" y="96" width="134" height="208" rx="12"/><path class="rule" d="M478 150h102M478 200h102M478 250h102"/>
+<path class="hot draw" pathLength="1" d="M480 256l18-22 18 10 18-40 14 8"/><path class="flow" d="M548 212l14-34 18-30"/>
+</svg></div>
+            <figcaption>Invoice fields, classified by CNNs, feed a forecast</figcaption>
+          </figure>
+          <div>
+            <p class="kind">Document intelligence</p>
+            <h3>PaperBrain</h3>
+            <p class="stack">Python · TensorFlow · FastAPI · GCP · Next.js</p>
+            <p class="project-copy">An AI invoice processing system pairing Google Vision OCR with custom CNN classifiers. A multi-stage inference pipeline processes documents in under 1.5s, with LSTM/TCN models for downstream forecasting on extracted transactional data.</p>
+            <dl class="stats"><div><dt>Extraction accuracy</dt><dd>96%</dd></div><div><dt>Per document</dt><dd>&lt;1.5s</dd></div></dl>
+            <div class="links">
+              <a class="btn" href="https://github.com/Niraj-01/PaperBrain" target="_blank" rel="noopener" data-mag="0.25">GitHub <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for PaperBrain (opens in a new tab)</span></a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" data-title="Experience" aria-labelledby="exp-h">
+      <div class="wrap-narrow">
+        <h2 class="label" id="exp-h" data-reveal>Experience and education</h2>
         <div>
-          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:var(--fs-h3); letter-spacing:-0.02em; line-height:1.05;">SDE Intern</h3>
-          <div style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e; margin:8px 0 18px;">TransBnk Solutions · Mumbai</div>
-          <ul style="list-style:none; display:grid; gap:12px;">
-            <li style="position:relative; padding-left:22px; color:#b9b8b3; font-size:var(--fs-body); line-height:1.5;"><span style="position:absolute; left:0; top:9px; width:6px; height:6px; border-radius:50%; background:#d8ff3e;"></span>Developed 8+ modules of an internal Request Hub Portal in Next.js and Tailwind CSS, integrating 15+ REST APIs serving 100+ daily internal users.</li>
-            <li style="position:relative; padding-left:22px; color:#b9b8b3; font-size:var(--fs-body); line-height:1.5;"><span style="position:absolute; left:0; top:9px; width:6px; height:6px; border-radius:50%; background:#d8ff3e;"></span>Cut code-review turnaround by 40% by configuring Husky pre-commit hooks with ESLint and Prettier across the 6-engineer team repository.</li>
-          </ul>
+        <article class="role" data-reveal>
+          <p class="when"><time datetime="2025-06">Jun 2025</time> – <time datetime="2025-07">Jul 2025</time></p>
+          <div>
+            <h3>SDE Intern</h3>
+            <p class="org">TransBnk Solutions · Mumbai</p>
+            <ul>
+              <li>Developed 8+ modules of an internal Request Hub Portal in Next.js and Tailwind CSS, integrating 15+ REST APIs serving 100+ daily internal users.</li>
+              <li>Cut code-review turnaround by 40% by configuring Husky pre-commit hooks with ESLint and Prettier across the 6-engineer team repository.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="role" data-reveal>
+          <p class="when"><time datetime="2023-08">Aug 2023</time> – <time datetime="2027-05">May 2027</time></p>
+          <div>
+            <h3>B.Tech, Computer Science Engineering</h3>
+            <p class="org">Amity University · Mumbai</p>
+            <ul>
+              <li>Google Build with AI Bootcamp: built and demoed Generative AI applications on Google's Gemini stack.</li>
+              <li>Google Solution Challenge: designed AI-driven solutions for the UN Sustainable Development Goals.</li>
+            </ul>
+          </div>
+        </article>
         </div>
       </div>
+    </section>
 
-      <div data-reveal data-role style="display:grid; grid-template-columns:200px 1fr; gap:30px; padding:38px 0; border-top:1px solid rgba(242,240,234,0.14); transition:padding-left .4s cubic-bezier(.22,.61,.36,1);">
-        <div style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#8a8a86;">Aug 2023 – May 2027</div>
-        <div>
-          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:var(--fs-h3); letter-spacing:-0.02em; line-height:1.05;">B.Tech, Computer Science Engineering</h3>
-          <div style="font-family:'Space Mono',monospace; font-size:var(--fs-small); color:#d8ff3e; margin:8px 0 18px;">Amity University · Mumbai</div>
-          <ul style="list-style:none; display:grid; gap:12px;">
-            <li style="position:relative; padding-left:22px; color:#b9b8b3; font-size:var(--fs-body); line-height:1.5;"><span style="position:absolute; left:0; top:9px; width:6px; height:6px; border-radius:50%; background:#d8ff3e;"></span>Google Build with AI Bootcamp: built and demoed Generative AI applications on Google's Gemini stack.</li>
-            <li style="position:relative; padding-left:22px; color:#b9b8b3; font-size:var(--fs-body); line-height:1.5;"><span style="position:absolute; left:0; top:9px; width:6px; height:6px; border-radius:50%; background:#d8ff3e;"></span>Google Solution Challenge: designed AI-driven solutions for the UN Sustainable Development Goals.</li>
-          </ul>
-        </div>
+    <section class="contact" id="contact" data-title="Contact" aria-labelledby="contact-h">
+      <p class="label" data-reveal>Contact</p>
+      <h2 id="contact-h" data-reveal>Let's talk<span class="dot">.</span></h2>
+      <p class="lead" data-reveal>Want an engineer who turns ideas into live, working software? I'm one email away.</p>
+      <div class="links" data-reveal>
+        <a class="btn btn-lg btn-primary email" href="mailto:nirajvaidya0.0@gmail.com" data-mag="0.25">nirajvaidya0.0@gmail.com</a>
+        <button class="btn btn-lg" id="copy" type="button" data-copy="nirajvaidya0.0@gmail.com" hidden>Copy email</button>
+        <a class="btn btn-lg" href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener" data-mag="0.25">LinkedIn <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
       </div>
+      <p class="sr-only" id="status" role="status"></p>
+    </section>
+  </main>
 
-      <div style="border-top:1px solid rgba(242,240,234,0.14);"></div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" data-title="Contact" style="padding:120px max(22px,4vw) 70px; border-top:1px solid rgba(242,240,234,0.12);">
-    <div style="max-width:1280px; margin:0 auto; text-align:center;">
-      <div data-reveal style="font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.18em; text-transform:uppercase; color:#d8ff3e; margin-bottom:36px;">( 04 ) / Contact</div>
-      <a href="mailto:nirajvaidya0.0@gmail.com" data-mag="0.25" data-cursor="email" style="display:inline-block; font-family:'Syne',sans-serif; font-weight:800; font-size:var(--fs-display); letter-spacing:-0.04em; line-height:0.92;" data-reveal>Let's talk<span style="color:#d8ff3e;">.</span></a>
-      <p data-reveal style="margin:36px auto 0; max-width:520px; color:#b9b8b3; font-size:var(--fs-body-lg); line-height:1.5;">Want an engineer who turns ideas into live, working software? I'm one email away.</p>
-      <div style="display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:40px;" data-reveal>
-        <a href="mailto:nirajvaidya0.0@gmail.com" data-mag="0.4" style="font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.08em; background:#d8ff3e; color:#0b0b0c; padding:16px 28px; border-radius:980px; font-weight:700;">nirajvaidya0.0@gmail.com</a>
-        <a href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener" data-mag="0.4" style="font-family:'Space Mono',monospace; font-size:var(--fs-small); text-transform:uppercase; letter-spacing:0.08em; border:1px solid rgba(242,240,234,0.25); padding:16px 28px; border-radius:980px;">LinkedIn ↗</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer style="padding:30px max(22px,4vw) 40px; border-top:1px solid rgba(242,240,234,0.12); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; font-family:'Space Mono',monospace; font-size:var(--fs-small); letter-spacing:0.04em; color:#8a8a86;">
-    <span>© 2026 Niraj Ashwin Vaidya</span>
-    <span id="clock" style="color:#b9b8b3;">00 : 00 : 00</span>
-    <div style="display:flex; gap:22px;">
-      <a href="https://github.com/Niraj-01" target="_blank" rel="noopener" data-mag="0.4">GitHub</a>
-      <a href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener" data-mag="0.4">LinkedIn</a>
-      <a href="https://leetcode.com/u/CIL2xvwG4T/" target="_blank" rel="noopener" data-mag="0.4">LeetCode</a>
-    </div>
+  <footer class="footer">
+    <p>© 2026 Niraj Ashwin Vaidya</p>
+    <p class="clock" aria-hidden="true"></p>
+    <ul>
+      <li><a href="https://github.com/Niraj-01" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://leetcode.com/u/CIL2xvwG4T/" target="_blank" rel="noopener">LeetCode</a></li>
+    </ul>
   </footer>
 
-</div>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const $ = (id) => document.getElementById(id);
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  const revealHero = () => {
-    document.querySelectorAll('[data-line-inner]').forEach((el, i) => {
-      if (reduce) { el.style.transform = 'none'; return; }
-      const a = el.animate([{transform:'translateY(110%)'},{transform:'translateY(0)'}], {duration:1000, delay:i*120, easing:'cubic-bezier(.22,.61,.36,1)', fill:'both'});
-      a.finished.then(() => { el.style.transform = 'none'; }).catch(()=>{});
-    });
-  };
-
-  // ---- Loader ----
-  const loader = $('loader'), num = $('loaderNum');
-  if (loader && num) {
-    let v = 0;
-    const tick = () => {
-      v += Math.max(1, Math.round((100 - v) * 0.14));
-      if (v >= 100) v = 100;
-      num.textContent = String(v).padStart(3, '0');
-      if (v < 100) setTimeout(tick, 55);
-      else {
-        loader.animate([{transform:'translateY(0)'},{transform:'translateY(-101%)'}], {duration:750, easing:'cubic-bezier(.76,0,.24,1)', fill:'forwards'});
-        setTimeout(() => { loader.style.display = 'none'; revealHero(); }, 780);
-      }
-    };
-    setTimeout(tick, 250);
-  } else { revealHero(); }
-
-  // ---- Custom cursor ----
-  const dot = $('cursorDot'), ring = $('cursorRing');
-  if (dot && ring && window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    let mx = innerWidth/2, my = innerHeight/2, rx = mx, ry = my;
-    window.addEventListener('mousemove', e => {
-      mx = e.clientX; my = e.clientY;
-      dot.style.transform = `translate(${mx}px,${my}px) translate(-50%,-50%)`;
-    });
-    const loop = () => { rx += (mx-rx)*0.16; ry += (my-ry)*0.16; ring.style.transform = `translate(${rx}px,${ry}px) translate(-50%,-50%)`; requestAnimationFrame(loop); };
-    loop();
-    document.addEventListener('mouseover', (e) => {
-      const t = e.target.closest('a,button,[data-cursor],[data-mag]');
-      if (!t) return;
-      ring.style.width='58px'; ring.style.height='58px'; ring.style.background='rgba(216,255,62,0.12)'; ring.style.borderColor='rgba(216,255,62,0.8)';
-    });
-    document.addEventListener('mouseout', (e) => {
-      if (e.target.closest && e.target.closest('a,button,[data-cursor],[data-mag]')) {
-        ring.style.width='38px'; ring.style.height='38px'; ring.style.background='transparent'; ring.style.borderColor='rgba(242,240,234,0.55)';
-      }
-    });
-  } else if (dot && ring) {
-    dot.style.display='none'; ring.style.display='none';
-  }
-
-  // ---- Magnetic ----
-  if (!reduce) {
-    document.querySelectorAll('[data-mag]').forEach(el => {
-      const s = parseFloat(el.getAttribute('data-mag')) || 0.3;
-      el.style.transition = 'transform .35s cubic-bezier(.22,.61,.36,1)';
-      el.addEventListener('mousemove', e => {
-        const r = el.getBoundingClientRect();
-        el.style.transform = `translate(${(e.clientX-r.left-r.width/2)*s}px, ${(e.clientY-r.top-r.height/2)*s}px)`;
-      });
-      el.addEventListener('mouseleave', () => { el.style.transform = 'translate(0,0)'; });
-    });
-  }
-
-  // ---- Scroll progress ----
-  const prog = $('progress');
-  const onScroll = () => {
-    if (prog) {
-      const h = document.documentElement.scrollHeight - innerHeight;
-      prog.style.width = (h > 0 ? (scrollY / h * 100) : 0) + '%';
-    }
-  };
-  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
-
-  // ---- Reveal on scroll ----
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(en => {
-      if (en.isIntersecting) {
-        const el = en.target;
-        if (reduce) { el.style.opacity = 1; el.style.transform = 'none'; }
-        else {
-          const a = el.animate([{opacity:0, transform:'translateY(34px)'},{opacity:1, transform:'translateY(0)'}], {duration:900, easing:'cubic-bezier(.22,.61,.36,1)', fill:'forwards'});
-          const fin = () => { el.style.opacity = '1'; el.style.transform = 'none'; };
-          a.addEventListener('finish', fin); a.finished.then(fin).catch(()=>{});
-        }
-        io.unobserve(el);
-      }
-    });
-  }, {threshold:0.14, rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('[data-reveal]').forEach(el => { el.style.opacity = '0'; io.observe(el); });
-
-  // ---- Word-by-word about reveal ----
-  const words = document.querySelector('[data-words]');
-  if (words && !words._done) {
-    words._done = true;
-    const txt = words.textContent; words.textContent = '';
-    txt.split(' ').forEach(w => {
-      const s = document.createElement('span');
-      s.textContent = w + ' '; s.style.color = 'rgba(242,240,234,0.16)'; s.style.transition = 'color .4s ease';
-      words.appendChild(s);
-    });
-    const spans = [...words.children];
-    const wio = new IntersectionObserver((es) => {
-      es.forEach(e => {
-        if (!e.isIntersecting) return;
-        const update = () => {
-          const r = words.getBoundingClientRect();
-          const start = innerHeight * 0.85, end = innerHeight * 0.25;
-          const p = Math.min(1, Math.max(0, (start - r.top) / (start - end + r.height)));
-          const lit = Math.floor(p * spans.length * 1.15);
-          spans.forEach((sp, i) => sp.style.color = i < lit ? '#f2f0ea' : 'rgba(242,240,234,0.16)');
-        };
-        window.addEventListener('scroll', update, {passive:true}); update();
-      });
-    }, {threshold:0});
-    wio.observe(words);
-  }
-
-  // ---- Project layout flip + hover ----
-  document.querySelectorAll('[data-proj]').forEach(p => {
-    const media = p.querySelector('[data-proj-media]');
-    if (media && media.getAttribute('data-proj-media') === 'true') { media.style.order = '2'; }
-    if (media) {
-      media.style.transition = 'transform .5s cubic-bezier(.22,.61,.36,1)';
-      p.addEventListener('mouseenter', () => { media.style.transform = 'scale(1.015)'; });
-      p.addEventListener('mouseleave', () => { media.style.transform = 'scale(1)'; });
-    }
-  });
-
-  // ---- Role hover indent ----
-  document.querySelectorAll('[data-role]').forEach(r => {
-    r.addEventListener('mouseenter', () => { r.style.paddingLeft = '18px'; });
-    r.addEventListener('mouseleave', () => { r.style.paddingLeft = '0'; });
-  });
-
-  // ---- Clock ----
-  const clk = $('clock');
-  if (clk) {
-    const upd = () => {
-      const d = new Date(new Date().toLocaleString('en-US', {timeZone:'Asia/Kolkata'}));
-      clk.textContent = d.toLocaleTimeString('en-GB') + ' IST';
-    };
-    upd(); setInterval(upd, 1000);
-  }
-
-  // ---- Responsive grid ----
-  const mq = window.matchMedia('(max-width: 820px)');
-  const applyMq = () => {
-    document.querySelectorAll('[data-proj]').forEach(p => {
-      p.style.gridTemplateColumns = mq.matches ? '1fr' : '1.05fr 0.95fr';
-      const media = p.querySelector('[data-proj-media]');
-      if (media && mq.matches) media.style.order = '';
-      else if (media && media.getAttribute('data-proj-media') === 'true') media.style.order = '2';
-    });
-    document.querySelectorAll('[data-role]').forEach(r => {
-      r.style.gridTemplateColumns = mq.matches ? '1fr' : '200px 1fr';
-    });
-  };
-  mq.addEventListener('change', applyMq); applyMq();
-
-  // ---- Document title + SR announcement per section ----
-  // Pattern: "<Section> — Niraj Vaidya · Software Engineer" (Home shows the base title).
-  const SITE = 'Niraj Vaidya · Software Engineer';
-  const srStatus = $('srStatus');
-  const sections = [...document.querySelectorAll('section[data-title]')];
-  let currentTitle = '';
-  const setTitle = (label) => {
-    const next = (!label || label === 'Home') ? SITE : `${label} — ${SITE}`;
-    if (next === currentTitle) return;
-    currentTitle = next;
-    document.title = next;
-    if (srStatus) srStatus.textContent = (!label || label === 'Home') ? SITE : label;
-  };
-  if (sections.length) {
-    // Track whichever section occupies the most viewport height.
-    const ratios = new Map();
-    const tio = new IntersectionObserver((entries) => {
-      entries.forEach(e => ratios.set(e.target, e.isIntersecting ? e.intersectionRatio : 0));
-      let best = null, bestR = 0;
-      ratios.forEach((r, el) => { if (r > bestR) { bestR = r; best = el; } });
-      if (best) setTitle(best.getAttribute('data-title'));
-    }, { threshold: [0.15, 0.35, 0.55, 0.75] });
-    sections.forEach(s => tio.observe(s));
-    // Direct hash navigation (menu clicks, deep links) updates the title immediately.
-    const fromHash = () => {
-      const el = location.hash && document.querySelector(location.hash);
-      if (el && el.matches('section[data-title]')) setTitle(el.getAttribute('data-title'));
-    };
-    window.addEventListener('hashchange', fromHash);
-    fromHash();
-  }
-});
-</script>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
 </body>
 </html>

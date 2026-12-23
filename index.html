@@ -6,27 +6,32 @@
 <title>Niraj Vaidya · Software Engineer</title>
 <meta name="description" content="Niraj Ashwin Vaidya. Software engineer who builds production AI products with Next.js, TypeScript and Python.">
 <meta name="author" content="Niraj Ashwin Vaidya">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#0c0c0a">
 <link rel="canonical" href="https://niraj-01.github.io/niraj-portfolio/">
 
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Niraj Vaidya">
+<meta property="og:locale" content="en_IN">
 <meta property="og:url" content="https://niraj-01.github.io/niraj-portfolio/">
 <meta property="og:title" content="Niraj Vaidya · Software Engineer">
 <meta property="og:description" content="Niraj Ashwin Vaidya. Software engineer who builds production AI products with Next.js, TypeScript and Python.">
-<meta property="og:image" content="https://niraj-01.github.io/niraj-portfolio/assets/img/og.png">
+<meta property="og:image" content="https://niraj-01.github.io/niraj-portfolio/assets/img/og.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Niraj Vaidya, software engineer">
+<meta property="og:image:alt" content="Niraj Vaidya, software engineer, beside a screen from the GymCentre dashboard">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Niraj Vaidya · Software Engineer">
+<meta name="twitter:description" content="Niraj Ashwin Vaidya. Software engineer who builds production AI products with Next.js, TypeScript and Python.">
+<meta name="twitter:image" content="https://niraj-01.github.io/niraj-portfolio/assets/img/og.jpg?v=3">
 
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/syne.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=3">
 <!-- If the script can't load, drop the "js" class so nothing stays hidden waiting for it. -->
-<script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="js/main.js?v=3" defer onerror="document.documentElement.classList.remove('js')"></script>
 
 <script type="application/ld+json">
 {
@@ -51,15 +56,16 @@
     <nav class="nav" aria-label="Main">
       <a class="logo" href="#top" aria-label="Niraj, back to top">Niraj<span class="dot">.</span></a>
       <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#work">Work</a></li>
-        <li class="opt"><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a class="hl" href="#about">About</a></li>
+        <li><a class="hl" href="#work">Work</a></li>
+        <li class="opt"><a class="hl" href="#experience">Experience</a></li>
+        <li><a class="hl" href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main" tabindex="-1">
+    <div class="screen">
     <section class="hero" id="top" data-title="Home">
       <p class="status label"><i aria-hidden="true"></i>Available for work · Mumbai, IN</p>
       <div class="hero-title">
@@ -68,8 +74,8 @@
       <div class="hero-foot">
         <p class="lead">I take products from idea to production: Gemini-powered vision pipelines and live platforms running daily operations for real businesses. Shipped, and used today.</p>
         <div class="hero-actions">
-          <a class="btn btn-lg btn-primary" href="#work" data-mag="0.25">Selected work <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1.5 6.5 6 11l4.5-4.5"/></svg></a>
-          <a class="btn btn-lg" href="#contact" data-mag="0.25">Get in touch</a>
+          <a class="btn btn-primary" href="#work" data-mag="0.25">Selected work <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v10M1.5 6.5 6 11l4.5-4.5"/></svg></a>
+          <a class="btn" href="#contact" data-mag="0.25">Get in touch</a>
         </div>
       </div>
     </section>
@@ -78,11 +84,12 @@
       <ul aria-label="Technologies I use"><li>Next.js</li><li>TypeScript</li><li class="hot">Gemini AI</li><li>Python</li><li>TensorFlow</li><li>Supabase</li><li>FastAPI</li><li>React</li><li>Firebase</li></ul>
       <ul aria-hidden="true"><li>Next.js</li><li>TypeScript</li><li class="hot">Gemini AI</li><li>Python</li><li>TensorFlow</li><li>Supabase</li><li>FastAPI</li><li>React</li><li>Firebase</li></ul>
     </div>
+    </div>
 
     <section class="about" id="about" data-title="About" aria-labelledby="about-h">
       <div class="wrap-narrow">
         <h2 class="label" id="about-h" data-reveal>About</h2>
-        <p class="statement">I'm Niraj, an engineer who ships AI products that real people use every day, and I move fast. From OCR pipelines that digitize handwritten registers to nutrition apps that read a plate from a photo, I turn ideas into live, working software.</p>
+        <p class="statement">I’m Niraj, an engineer who ships AI products that real people use every day, and I move fast. From OCR pipelines that digitize handwritten registers to nutrition apps that read a plate from a photo, I turn ideas into live, working software.</p>
         <div class="toolkit" data-reveal>
           <div><h3>Interface</h3><ul><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Recharts</li></ul></div>
           <div><h3>Backend and data</h3><ul><li>Python</li><li>FastAPI</li><li>Supabase</li><li>Postgres</li><li>Firebase</li></ul></div>
@@ -96,20 +103,20 @@
       <div class="wrap">
         <div class="section-head" data-reveal>
           <h2 id="work-h">Selected Work</h2>
-          <p class="label">2024–2026</p>
+          <p class="meta">2024–2026</p>
         </div>
         <div class="projects">
         <article class="project" data-reveal>
           <figure class="figure">
-            <div class="frame"><img src="assets/img/gymcentre.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="GymCentre admin dashboard with member statistics and a table of recent payments"></div>
-            <figcaption>Admin dashboard preview, with sample data</figcaption>
+            <div class="frame"><img src="assets/img/gymcentre.webp?v=3" width="1600" height="1000" loading="lazy" decoding="async" alt="GymCentre admin dashboard with member statistics and a table of recent payments"></div>
+            <figcaption class="meta">Admin dashboard preview, with sample data</figcaption>
           </figure>
           <div>
-            <p class="kind">Production AI platform</p>
+            <p class="kind meta">Production AI platform</p>
             <h3>GymCentre</h3>
             <p class="stack">Next.js · TypeScript · Supabase · Gemini AI</p>
             <p class="project-copy">A full-stack gym management platform running live operations for Matoshree Fitness. Tenant-isolated dashboard backed by Postgres Row-Level Security, a Gemini Vision OCR module that digitizes handwritten registers, and one-tap WhatsApp renewal reminders.</p>
-            <dl class="stats"><div><dt>Active members</dt><dd>75+</dd></div><div><dt>OCR accuracy</dt><dd>94%</dd></div><div><dt>Saved per week</dt><dd><span class="approx">~</span>10h</dd></div></dl>
+            <dl class="stats"><div><dt class="meta">Active members</dt><dd>75+</dd></div><div><dt class="meta">OCR accuracy</dt><dd>94%</dd></div><div><dt class="meta">Saved per week</dt><dd><span class="approx">~</span>10h</dd></div></dl>
             <div class="links">
               <a class="btn" href="https://gym-centre-nu.vercel.app" target="_blank" rel="noopener" data-mag="0.25">Live <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for GymCentre (opens in a new tab)</span></a>
               <a class="btn" href="https://github.com/Niraj-01/gym-center" target="_blank" rel="noopener" data-mag="0.25">GitHub <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for GymCentre (opens in a new tab)</span></a>
@@ -119,15 +126,15 @@
 
         <article class="project" data-reveal>
           <figure class="figure">
-            <div class="frame"><img src="assets/img/calories.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Three Calories Tracker phone screens: a month calendar of logged days, today’s calorie ring, and a 30-day calorie chart"></div>
-            <figcaption>History, today and insights, with demo data</figcaption>
+            <div class="frame"><img src="assets/img/calories.webp?v=3" width="1600" height="1000" loading="lazy" decoding="async" alt="Three Calories Tracker phone screens: a month calendar of logged days, today’s calorie ring, and a 30-day calorie chart"></div>
+            <figcaption class="meta">History, today and insights, with demo data</figcaption>
           </figure>
           <div>
-            <p class="kind">AI nutrition app</p>
+            <p class="kind meta">AI nutrition app</p>
             <h3>Calories Tracker</h3>
             <p class="stack">Next.js · React · Gemini Vision · Firebase · Recharts</p>
             <p class="project-copy">A live, mobile-first nutrition tracker where users log meals via AI photo scan, barcode, or search, recognizing food and estimating calories and macros at ~92% accuracy. Auto-personalizes BMR/TDEE goals and visualizes macro, water, and weight trends.</p>
-            <dl class="stats"><div><dt>Macro accuracy</dt><dd><span class="approx">~</span>92%</dd></div><div><dt>Photo, barcode, search</dt><dd>3-way</dd></div></dl>
+            <dl class="stats"><div><dt class="meta">Macro accuracy</dt><dd><span class="approx">~</span>92%</dd></div><div><dt class="meta">Photo, barcode, search</dt><dd>3-way</dd></div></dl>
             <div class="links">
               <a class="btn" href="https://calories-88b0d.web.app/" target="_blank" rel="noopener" data-mag="0.25">Live <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for Calories Tracker (opens in a new tab)</span></a>
               <a class="btn" href="https://github.com/Niraj-01/calories" target="_blank" rel="noopener" data-mag="0.25">GitHub <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for Calories Tracker (opens in a new tab)</span></a>
@@ -137,15 +144,15 @@
 
         <article class="project" data-reveal>
           <figure class="figure">
-            <div class="frame"><img src="assets/img/paperbrain.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="PaperBrain invoice builder with an editable form beside the finished invoice"></div>
-            <figcaption>Invoice builder, with a demo invoice</figcaption>
+            <div class="frame"><img src="assets/img/paperbrain.webp?v=3" width="1600" height="1000" loading="lazy" decoding="async" alt="PaperBrain invoice builder with an editable form beside the finished invoice"></div>
+            <figcaption class="meta">Invoice builder, with a demo invoice</figcaption>
           </figure>
           <div>
-            <p class="kind">Document intelligence</p>
+            <p class="kind meta">Document intelligence</p>
             <h3>PaperBrain</h3>
             <p class="stack">Python · TensorFlow · FastAPI · GCP · Next.js</p>
             <p class="project-copy">An AI invoice processing system pairing Google Vision OCR with custom CNN classifiers. A multi-stage inference pipeline processes documents in under 1.5s, with LSTM/TCN models for downstream forecasting on extracted transactional data.</p>
-            <dl class="stats"><div><dt>Extraction accuracy</dt><dd>96%</dd></div><div><dt>Per document</dt><dd>&lt;1.5s</dd></div></dl>
+            <dl class="stats"><div><dt class="meta">Extraction accuracy</dt><dd>96%</dd></div><div><dt class="meta">Per document</dt><dd>&lt;1.5s</dd></div></dl>
             <div class="links">
               <a class="btn" href="https://github.com/Niraj-01/PaperBrain" target="_blank" rel="noopener" data-mag="0.25">GitHub <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> for PaperBrain (opens in a new tab)</span></a>
             </div>
@@ -160,10 +167,10 @@
         <h2 class="label" id="exp-h" data-reveal>Experience and education</h2>
         <div>
         <article class="role" data-reveal>
-          <p class="when"><time datetime="2025-06">Jun 2025</time> – <time datetime="2025-07">Jul 2025</time></p>
+          <p class="when meta"><time datetime="2025-06">Jun 2025</time> – <time datetime="2025-07">Jul 2025</time></p>
           <div>
             <h3>SDE Intern</h3>
-            <p class="org">TransBnk Solutions · Mumbai</p>
+            <p class="org meta">TransBnk Solutions · Mumbai</p>
             <ul>
               <li>Developed 8+ modules of an internal Request Hub Portal in Next.js and Tailwind CSS, integrating 15+ REST APIs serving 100+ daily internal users.</li>
               <li>Cut code-review turnaround by 40% by configuring Husky pre-commit hooks with ESLint and Prettier across the 6-engineer team repository.</li>
@@ -171,12 +178,12 @@
           </div>
         </article>
         <article class="role" data-reveal>
-          <p class="when"><time datetime="2023-08">Aug 2023</time> – <time datetime="2027-05">May 2027</time></p>
+          <p class="when meta"><time datetime="2023-08">Aug 2023</time> – <time datetime="2027-05">May 2027</time></p>
           <div>
             <h3>B.Tech, Computer Science Engineering</h3>
-            <p class="org">Amity University · Mumbai</p>
+            <p class="org meta">Amity University · Mumbai</p>
             <ul>
-              <li>Google Build with AI Bootcamp: built and demoed Generative AI applications on Google's Gemini stack.</li>
+              <li>Google Build with AI Bootcamp: built and demoed Generative AI applications on Google’s Gemini stack.</li>
               <li>Google Solution Challenge: designed AI-driven solutions for the UN Sustainable Development Goals.</li>
             </ul>
           </div>
@@ -186,29 +193,30 @@
     </section>
 
     <section class="contact" id="contact" data-title="Contact" aria-labelledby="contact-h">
-      <p class="label" data-reveal>Contact</p>
-      <h2 id="contact-h" data-reveal>Let's talk<span class="dot">.</span></h2>
-      <p class="lead" data-reveal>Want an engineer who turns ideas into live, working software? I'm one email away.</p>
-      <div class="links" data-reveal>
-        <a class="btn btn-lg btn-primary email" href="mailto:nirajvaidya0.0@gmail.com" data-mag="0.25">nirajvaidya0.0@gmail.com</a>
-        <button class="btn btn-lg" id="copy" type="button" data-copy="nirajvaidya0.0@gmail.com" hidden>Copy email</button>
-        <a class="btn btn-lg" href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener" data-mag="0.25">LinkedIn <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+      <div data-reveal>
+      <p class="label">Contact</p>
+      <h2 id="contact-h">Let’s talk<span class="dot">.</span></h2>
+      <p class="lead">Want an engineer who turns ideas into live, working software? I’m one email away.</p>
+      <div class="links">
+        <a class="btn btn-primary" href="mailto:nirajvaidya0.0@gmail.com" data-mag="0.25"><span class="code">nirajvaidya0.0@gmail.com</span></a>
+        <button class="btn" id="copy" type="button" data-copy="nirajvaidya0.0@gmail.com" hidden>Copy email</button>
+        <a class="btn" href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener" data-mag="0.25">LinkedIn <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.5 2H10v6.5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
       </div>
       <p class="sr-only" id="status" role="status"></p>
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="footer meta">
     <p>© 2026 Niraj Ashwin Vaidya</p>
     <p class="clock" aria-hidden="true"></p>
     <ul>
-      <li><a href="https://github.com/Niraj-01" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://leetcode.com/u/CIL2xvwG4T/" target="_blank" rel="noopener">LeetCode</a></li>
+      <li><a class="hl" href="https://github.com/Niraj-01" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a class="hl" href="https://linkedin.com/in/niraj-vaidya" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a class="hl" href="https://leetcode.com/u/CIL2xvwG4T/" target="_blank" rel="noopener">LeetCode</a></li>
     </ul>
   </footer>
 
-  <div class="cursor-ring" aria-hidden="true"></div>
-  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"><i class="cursor-ring"></i><i class="cursor-dot"></i></div>
 </body>
 </html>
